@@ -1,14 +1,25 @@
-### Hi, I'm `@niujunr` 👋
+### Hi, I'm Junru Niu (牛君儒) 👋
+
+[![Homepage](https://img.shields.io/badge/Homepage-niujunr.github.io%2Fjunru-1f4f82?style=flat-square)](https://niujunr.github.io/junru/)
+[![Live AI Usage](https://img.shields.io/badge/AI%20Usage-Live%20Dashboard-4285F4?style=flat-square)](https://niujunr.github.io/junru/usage.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Junru%20Niu-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/junru-niu-6a92491a7)
+[![Email](https://img.shields.io/badge/Email-niujunr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:niujunr@gmail.com)
 
 Builder & open-source contributor working across **TypeScript**, **Python**, **AI agent workflows**, and **programmatic media & developer tooling**.
 
+- 🎓 **Education**: M.S. in Social Policy & Data Analytics, **University of Pennsylvania** · B.A. in Economics & Sociology, **The University of Texas at Austin**
+- 🌐 **Website**: [niujunr.github.io/junru/en/](https://niujunr.github.io/junru/en/) · [Live Multi-Model AI Token Usage Dashboard](https://niujunr.github.io/junru/en/usage.html)
+
 #### 🚀 Selected Upstream Contributions
-- **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** — [#13818](https://github.com/remotion-dev/remotion/pull/13818) *(merged)*: Hardened `@remotion/lambda` site deployment against broken, cyclic, and upload-stage directory symlinks across validation, hashing, and S3 upload stages (closing [#9421](https://github.com/remotion-dev/remotion/issues/9421)), with cross-platform unit/integration tests and API docs.
+- **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** *(20k+ ★)* — [#13818](https://github.com/remotion-dev/remotion/pull/13818) *(merged, closes [#9421](https://github.com/remotion-dev/remotion/issues/9421))*: Production bug fix hardening `@remotion/lambda` site deployment against broken, cyclic, and upload-stage directory symlinks. Consolidated validation, hashing, and S3 upload into a unified module with cross-platform POSIX/Windows error mapping, unit/integration tests, and docs—merged directly into `main` with zero revisions by founder [@JonnyBurger](https://github.com/JonnyBurger).
 
 #### 🔧 Focus Areas
 - **AI Engineering & Multimodal Pipelines** — Agent workflows, structured research & extraction, programmatic video rendering, and local inference tooling
-- **Data & Quantitative Tooling** — High-throughput scanners, filings analysis, and read-only monitoring systems
+- **Data & Automation Tooling** — High-throughput pipelines, telemetry dashboards, and read-only monitoring systems
 - **Production-Driven Upstream Fixes** — Root-cause fixes, cross-platform edge-case hardening, and regression test coverage in tools I ship with
+
+#### ✍️ Selected Writing
+- **[From Shou Chew to Jensen Huang: How the U.S. Congress Has Tamed Corporate Giants Over 115 Years](https://mp.weixin.qq.com/s/RqCfp5cEtdX-91OOezBlJA)** *(100K+ reads)* — 13,500-word Chinese essay & 41-minute podcast episode on congressional hearings and tech giants.
 
 #### 🛠️ Core Stack
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -22,3 +33,14 @@ Builder & open-source contributor working across **TypeScript**, **Python**, **A
 - **Reproduce first**: Every bug fix starts with a minimal failing regression test.
 - **Fix the root cause**: Harden all affected boundaries instead of patching a single symptom.
 - **Clarity over cleverness**: Prefer clean abstractions, explicit edge-case handling, and clear diagnostics.
+
+---
+
+### 中文简介
+
+你好，我是 **牛君儒（Junru Niu）**，工程师与开源贡献者，日常围绕 **TypeScript / Python**、**AI Agent 工作流**、**自动化视频渲染与开发者工具** 展开实践。
+
+- 🎓 **教育背景**：**宾夕法尼亚大学** 社会政策与数据分析硕士（MS） · **得克萨斯大学奥斯汀分校** 经济学与社会学双学士（BA）
+- 🌐 **个人主页**：[niujunr.github.io/junru/](https://niujunr.github.io/junru/) · [个人 AI 用量实时看板](https://niujunr.github.io/junru/usage.html)（每日自动统计多模型 Token 用量）
+- 🚀 **代表性开源贡献**：向 `20k+ ★` 开源视频框架 **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** 提交 [#13818](https://github.com/remotion-dev/remotion/pull/13818)（Closes [#9421](https://github.com/remotion-dev/remotion/issues/9421)），统一修复 `@remotion/lambda` 站点部署链路在校验、哈希与 S3 上传三阶段的目录软链与坏软链问题，补齐 POSIX / Windows 跨平台错误映射、单元/集成测试与官方文档，由创始人 [@JonnyBurger](https://github.com/JonnyBurger) 零返工直接合入主干。
+- ✍️ **精选写作**：[《从周受资到黄仁勋：3.6万亿算力帝王国会山受审，美国国会115年驯服商业巨头的宪政铁律》](https://mp.weixin.qq.com/s/RqCfp5cEtdX-91OOezBlJA)（1.35 万字长文 + 41 分钟播客，阅读突破 **10 万+**）。
