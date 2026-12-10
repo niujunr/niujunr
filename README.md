@@ -7,7 +7,7 @@
 
 Builder & open-source contributor working across **TypeScript**, **Python**, **AI agent workflows**, and **programmatic media & developer tooling**.
 
-- 🎓 **Education**: M.S. in Social Policy & Data Analytics, **University of Pennsylvania** · B.A. in Economics & Sociology, **The University of Texas at Austin**
+- 🎓 **Education**: M.S., **University of Pennsylvania** (2024) · B.A., **The University of Texas at Austin** (2022)
 - 🌐 **Website**: [niujunr.github.io/junru/en/](https://niujunr.github.io/junru/en/) · [Live Multi-Model AI Token Usage Dashboard](https://niujunr.github.io/junru/en/usage.html)
 
 #### 🚀 Selected Upstream Contributions
@@ -41,7 +41,7 @@ Builder & open-source contributor working across **TypeScript**, **Python**, **A
 
 你好，我是 **牛君儒（Junru Niu）**，工程师与开源贡献者，日常围绕 **TypeScript / Python**、**AI Agent 工作流**、**自动化视频渲染与开发者工具** 展开实践。
 
-- 🎓 **教育背景**：**宾夕法尼亚大学** 社会政策与数据分析硕士（MS） · **得克萨斯大学奥斯汀分校** 经济学与社会学双学士（BA）
+- 🎓 **教育背景**：**宾夕法尼亚大学** 硕士（MS, 2024） · **得克萨斯大学奥斯汀分校** 学士（BA, 2022）
 - 🌐 **个人主页**：[niujunr.github.io/junru/](https://niujunr.github.io/junru/) · [个人 AI 用量实时看板](https://niujunr.github.io/junru/usage.html)（每日自动统计多模型 Token 用量）
 - 🚀 **代表性开源贡献**：
   - **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)**（`20k+ ★`）— [#13818](https://github.com/remotion-dev/remotion/pull/13818)（Closes [#9421](https://github.com/remotion-dev/remotion/issues/9421)）：统一修复 `@remotion/lambda` 站点部署链路在校验、哈希与 S3 上传三阶段的目录软链与坏软链问题，补齐 POSIX / Windows 跨平台错误映射、单元/集成测试与官方文档，由创始人 [@JonnyBurger](https://github.com/JonnyBurger) 零返工直接合入主干。
