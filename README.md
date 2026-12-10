@@ -12,6 +12,7 @@ Builder & open-source contributor working across **TypeScript**, **Python**, **A
 
 #### 🚀 Selected Upstream Contributions
 - **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** *(20k+ ★)* — [#13818](https://github.com/remotion-dev/remotion/pull/13818) *(merged, closes [#9421](https://github.com/remotion-dev/remotion/issues/9421))*: Production bug fix hardening `@remotion/lambda` site deployment against broken, cyclic, and upload-stage directory symlinks. Consolidated validation, hashing, and S3 upload into a unified module with cross-platform POSIX/Windows error mapping, unit/integration tests, and docs—merged directly into `main` with zero revisions by founder [@JonnyBurger](https://github.com/JonnyBurger).
+- **[Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio)** — [#1276](https://github.com/Neywa-Labs/mlx-audio/pull/1276) *(merged, closes [#557](https://github.com/Neywa-Labs/mlx-audio/issues/557))*: Fixed Qwen3-TTS voice-cloning validation on Apple Silicon MLX so incompatible reference-audio options on non-Base models fail fast with explicit `ValueError` / HTTP 400 diagnostics instead of silent misbehavior, backed by regression tests—approved (`LGTM`) and merged by [@lucasnewman](https://github.com/lucasnewman).
 
 #### 🔧 Focus Areas
 - **AI Engineering & Multimodal Pipelines** — Agent workflows, structured research & extraction, programmatic video rendering, and local inference tooling
@@ -42,5 +43,7 @@ Builder & open-source contributor working across **TypeScript**, **Python**, **A
 
 - 🎓 **教育背景**：**宾夕法尼亚大学** 社会政策与数据分析硕士（MS） · **得克萨斯大学奥斯汀分校** 经济学与社会学双学士（BA）
 - 🌐 **个人主页**：[niujunr.github.io/junru/](https://niujunr.github.io/junru/) · [个人 AI 用量实时看板](https://niujunr.github.io/junru/usage.html)（每日自动统计多模型 Token 用量）
-- 🚀 **代表性开源贡献**：向 `20k+ ★` 开源视频框架 **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** 提交 [#13818](https://github.com/remotion-dev/remotion/pull/13818)（Closes [#9421](https://github.com/remotion-dev/remotion/issues/9421)），统一修复 `@remotion/lambda` 站点部署链路在校验、哈希与 S3 上传三阶段的目录软链与坏软链问题，补齐 POSIX / Windows 跨平台错误映射、单元/集成测试与官方文档，由创始人 [@JonnyBurger](https://github.com/JonnyBurger) 零返工直接合入主干。
+- 🚀 **代表性开源贡献**：
+  - **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)**（`20k+ ★`）— [#13818](https://github.com/remotion-dev/remotion/pull/13818)（Closes [#9421](https://github.com/remotion-dev/remotion/issues/9421)）：统一修复 `@remotion/lambda` 站点部署链路在校验、哈希与 S3 上传三阶段的目录软链与坏软链问题，补齐 POSIX / Windows 跨平台错误映射、单元/集成测试与官方文档，由创始人 [@JonnyBurger](https://github.com/JonnyBurger) 零返工直接合入主干。
+  - **[Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio)** — [#1276](https://github.com/Neywa-Labs/mlx-audio/pull/1276)（Closes [#557](https://github.com/Neywa-Labs/mlx-audio/issues/557)）：修复 Apple Silicon MLX 语音框架中非 Base 版 Qwen3-TTS 模型传入语音克隆参考音频时不报错的问题，改为快速抛出明确的 `ValueError` / HTTP 400 诊断并补齐回归测试，获维护者 [@lucasnewman](https://github.com/lucasnewman) 批准（`LGTM`）合入主干。
 - ✍️ **精选写作**：[《从周受资到黄仁勋：3.6万亿算力帝王国会山受审，美国国会115年驯服商业巨头的宪政铁律》](https://mp.weixin.qq.com/s/RqCfp5cEtdX-91OOezBlJA)（1.35 万字长文 + 41 分钟播客，阅读突破 **10 万+**）。
